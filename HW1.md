@@ -1,6 +1,6 @@
 1.NOT  
 Nand(a=in, b=in, out=out);   
-
+<img src=1.jpg>
 2.AND  
 Nand(a=a, b=b, out=AnandB);  
 Nand(a=AnandB, b=AnandB, out=out);  
