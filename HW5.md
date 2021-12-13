@@ -1,7 +1,7 @@
 1.Bit  
 Mux(b=in,a=o,sel=load,out=Muxab);  
 DFF(in=Muxab,out=o,out=out);  
-
+<img src=Bit.jpg>  
 2.Register(16-bit)  
 Bit(in=in[15], load=load, out=out[15]);  
 Bit(in=in[14], load=load, out=out[14]);  
@@ -19,7 +19,7 @@ Bit(in=in[3],  load=load, out=out[3]);
 Bit(in=in[2],  load=load, out=out[2]);  
 Bit(in=in[1],  load=load, out=out[1]);  
 Bit(in=in[0],  load=load, out=out[0]);  
-
+<img src=Register.jpg>  
 3.RAM8(16-bit / 8-register memory)   
 DMux8Way(in=load, sel=address, a=L0, b=L1, c=L2, d=L3, e=L4, f=L5, g=L6, h=L7);  
     
@@ -33,3 +33,4 @@ Register(in=in, load=L6, out=r6);
 Register(in=in, load=L7, out=r7);  
     
 Mux8Way16(a=r0, b=r1, c=r2, d=r3, e=r4, f=r5, g=r6, h=r7, sel=address, out=out);  
+<img src=RAM8.jpg>
