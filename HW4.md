@@ -84,7 +84,7 @@
     Mux16(a=y1, b=noty1, sel=ny, out=y2);   ny為1 y加負號  
     Add16(a=x2, b=y2, out=addxy);    加  
     And16(a=x2, b=y2, out=andxy);   乘  
-    Mux16(a=andxy, b=addxy, sel=f, out=o1);  選+或*
+    Mux16(a=andxy, b=addxy, sel=f, out=o1);  選+或*  
     Not16(in=o1, out=noto1);  
     Mux16(a=o1, b=noto1, sel=no, out=o2, out=out, out[0..7]=outLow, out[8..15]=outHigh, out[15]=ng);  NO是加負號
     out[15]=ng是因為最高位元為負
