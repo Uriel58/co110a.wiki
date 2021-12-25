@@ -14,7 +14,7 @@
     Not(in=in[3], out=out[3]);  
     Not(in=in[2], out=out[2]);  
     Not(in=in[1], out=out[1]);  
-    Not(in=in[0], out=out[0]);
+    Not(in=in[0], out=out[0]);  
     //not的16位元版  
 2.And16  
     And(a=a[15], b=b[15], out=out[15]);  
@@ -33,7 +33,7 @@
     And(a=a[2], b=b[2], out=out[2]);  
     And(a=a[1], b=b[1], out=out[1]);  
     And(a=a[0], b=b[0], out=out[0]);  
-    ////and的16位元版 
+    ////and的16位元版   
 3.OR16  
     Or(a=a[15], b=b[15], out=out[15]);  
     Or(a=a[14], b=b[14], out=out[14]);  
@@ -51,7 +51,7 @@
     Or(a=a[2], b=b[2], out=out[2]);  
     Or(a=a[1], b=b[1], out=out[1]);  
     Or(a=a[0], b=b[0], out=out[0]);  
-    //OR的16位元版 
+    //OR的16位元版   
 4.MUX16  
     Mux(a=a[15], b=b[15], sel=sel, out=out[15]);  
     Mux(a=a[14], b=b[14], sel=sel, out=out[14]);  
@@ -69,7 +69,7 @@
     Mux(a=a[2],  b=b[2],  sel=sel, out=out[2]);  
     Mux(a=a[1],  b=b[1],  sel=sel, out=out[1]);  
     Mux(a=a[0],  b=b[0],  sel=sel, out=out[0]);  
-    //MUX的16位元版 
+    //MUX的16位元版   
 5.OR8WAY   
     Or(a=in[7], b=in[6], out=or76);  
     Or(a=in[5], b=in[4], out=or54);  
@@ -78,16 +78,18 @@
     Or(a=or76, b=or54, out=or74);  
     Or(a=or32, b=or10, out=or30);   
     Or(a=or74, b=or30, out=out);  
-    
+<img src=OR8WAY.jpg>  
 6.Mux4Way16  
     PARTS:  
     Mux16(a=a, b=b, sel=sel[0], out=outab);  
     Mux16(a=c, b=d, sel=sel[0], out=outcd);  
     Mux16(a=outab, b=outcd, sel=sel[1], out=out);  
+<img src=Mux4Way16.jpg>  
 7.Mux8Way16  
     Mux4Way16(a=a, b=b, c=c, d=d, sel=sel[0..1], out=outad);   
     Mux4Way16(a=e, b=f, c=g, d=h, sel=sel[0..1], out=outeh);  
     Mux16(a=outad, b=outeh, sel=sel[2], out=out);  
+<img src=Mux4Way16.jpg>  
 8.DMux4Way  
     PARTS:  
     DMux(in=in,sel=sel[1],a=ab,b=cd);  
@@ -102,6 +104,7 @@
 |  1  |  01  |  0  |  1  |  0  |  0  |  
 |  1  |  10  |  0  |  0  |  1  |  0  |  
 |  1  |  11  |  0  |  0  |  0  |  1  |  
+<img src=DMux4Way.jpg>  
 9.DMux8Way  
     PARTS:  
     DMux(in=in, sel=sel[2], a=abcd, b=efgh);  
@@ -124,5 +127,6 @@
 |  1  |  101  |  0  |  0  |  0  |  0  |  0  |  1  |  0  |  0  |  
 |  1  |  110  |  0  |  0  |  0  |  0  |  0  |  0  |  1  |  0  |  
 |  1  |  111  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |  1  |  
+<img src=DMux8Way.jpg>   
 證明迪摩根定律二式 Not(x Or y) = Not(x) And Not(y)  
 <img src=0.jpg>   
