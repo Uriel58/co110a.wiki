@@ -87,7 +87,7 @@
     Mux16(a=andxy, b=addxy, sel=f, out=o1);  選+或*  
     Not16(in=o1, out=noto1);  
     Mux16(a=o1, b=noto1, sel=no, out=o2, out=out, out[0..7]=outLow, out[8..15]=outHigh, out[15]=ng);  NO是加負號
-    out[15]=ng是因為最高位元為負
+    out[15]=ng是因為最高位元為負  
     Or8Way(in=outLow, out=orLow);  
     Or8Way(in=outHigh, out=orHigh);   
     Or(a=orLow, b=orHigh, out=notzr);    
