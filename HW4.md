@@ -49,9 +49,9 @@
     And16(a=x2, b=y2, out=andxy);             
     
     Mux16(a=andxy, b=addxy, sel=f, out=o1);  
-    Not16(in=o1, out=noto1);                  
-    
+    Not16(in=o1, out=noto1);     
     Mux16(a=o1, b=noto1, sel=no, out=out);  
+    ///加負號的ALU
 <img src=ALU-nostat.jpg>  
 
 2.ALU  
