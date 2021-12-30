@@ -52,8 +52,9 @@
 <img src=RAM16K.jpg>     
 1-4都是類似的東西    
 5.PC(16-bit program counter)  
-    Register(in=if3, load=true, out=o, out=out);
-    Inc16(in=o, out=oInc);
+    
+    Register(in=if3, load=true, out=o, out=out);  
+    Inc16(in=o, out=oInc);  
     
     Mux16(a=o,   b=oInc,  sel=inc,   out=if1); //////inc-->下一步  
     Mux16(a=if1, b=in,    sel=load,  out=if2); ////////load = 1 跑inc  
