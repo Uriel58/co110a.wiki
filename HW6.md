@@ -56,7 +56,7 @@
     Register(in=if3, load=true, out=o, out=out);  
     Inc16(in=o, out=oInc);  
     
-    Mux16(a=o,   b=oInc,  sel=inc,   out=if1); //////inc-->下一步  
+    Mux16(a=o,   b=oInc,  sel=inc,   out=if1); //////inc = 0-->不變  
     Mux16(a=if1, b=in,    sel=load,  out=if2); ////////load = 1 跑inc  
     Mux16(a=if2, b=false,  sel=reset, out=if3);  /////執行reset時變0
 <img src=PC.jpg>  
