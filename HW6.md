@@ -11,7 +11,7 @@
     RAM8(in=in,  load=L7, address=address[0..2], out=o7);  
 
     Mux8Way16(a=o0, b=o1, c=o2, d=o3, e=o4, f=o5, g=o6, h=o7, sel=address[3..5], out=out);  
-<img src=RAM64.jpg>  
+<img src=RAM64.jpg>    
 2.RAM512(16-bit / 512-register memory)  
     DMux8Way(in=load, sel=address[6..8], a=L0, b=L1, c=L2, d=L3, e=L4, f=L5, g=L6, h=L7);  
     
@@ -25,7 +25,7 @@
     RAM64(in=in,  load=L7, address=address[0..5], out=o7);  
 
     Mux8Way16(a=o0, b=o1, c=o2, d=o3, e=o4, f=o5, g=o6, h=o7, sel=address[6..8], out=out);  
-<img src=RAM512.jpg>  
+<img src=RAM512.jpg>    
 3.RAM4K(16-bit / 4096-register memory)  
     DMux8Way(in=load, sel=address[9..11], a=L0, b=L1, c=L2, d=L3, e=L4, f=L5, g=L6, h=L7);  
     
@@ -39,7 +39,7 @@
     RAM512(in=in,  load=L7, address=address[0..8], out=o7);  
 
     Mux8Way16(a=o0, b=o1, c=o2, d=o3, e=o4, f=o5, g=o6, h=o7, sel=address[9..11], out=out);  
-<img src=RAM4K.jpg>  
+<img src=RAM4K.jpg>    
 4.RAM16K(16-bit / 16384-register memory)  
     DMux4Way(in=load, sel=address[12..13], a=L0, b=L1, c=L2, d=L3);  
     
