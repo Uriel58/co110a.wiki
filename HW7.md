@@ -17,7 +17,7 @@
 15	0;JMP  
 16	@16  
 17	0;JMP  
-
+<img src=Mult.png>  
 2.Fill.asm  
 0	@0   
 1	D=A  
@@ -37,3 +37,4 @@
 15	0;JMP  
 16	@16  
 17	0;JMP  
+<img src=Fill.png>  
