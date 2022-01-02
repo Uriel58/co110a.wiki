@@ -1,38 +1,20 @@
 1.Mult.asm  
-@0
-D=A
-@R2
-M=D 
-//    while (R0 > 0) {
-// => loop:
-(loop)
-// =>    if (R0 <= 0) goto exit1;
-@R0
-D=M
-@exit1
-D; JLE
-
-// =>  R2 = R2 + R1;
-@R1
-D=M 
-@R2
-M=D+M
-
-// =>  R0 = R0 - 1;
-@R0
-M=M-1
-
-//     printf("R0=%d R1=%d R2=%d\n", R0, R1, R2);
-// =>  goto loop;
-@loop
-0;JMP
-
-// => exit1:
-(exit1)
-@exit1
-0;JMP
-//    }
-    
-//     printf("R2=%d\n", R2);
-// }
+0	@0  
+1	D=A  
+2	@2    
+3	M=D  ///R2
+4	@0  
+5	D=M  
+6	@16  
+7	D;JLE  //D<=0 jump  
+8	@1  
+9	D=M  
+10	@2  
+11	M=D+M  // R2 = R2 + R1  
+12	@0  
+13	M=M-1  //R0 = R0 - 1  
+14	@4  
+15	0;JMP  
+16	@16  
+17	0;JMP  
 2.Fill.asm  
