@@ -36,4 +36,4 @@ CPU.hdl
     
     And(a=isC, b=d3, out=writeM);   
     /////  
-
+<img src=Mult.png>
