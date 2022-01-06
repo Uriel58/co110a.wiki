@@ -16,5 +16,13 @@
 		   Mux16(a=outS, b=outK, sel=address[13], out=outSK);
                    ////把三個連接起來
     }  
-	  
+<img src=Memory.jpg>  	  
 2.Computer.hdl   
+
+
+
+
+
+
+
+<img src=Computer.jpg>  	
