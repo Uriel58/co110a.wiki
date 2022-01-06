@@ -92,7 +92,14 @@
 | 0000000000010001 | 0000000000000011 | 0 | 0 | 0 | 1 | 1 | 1 | 1111111111110010 | 0 | 1 |  
 | 0000000000010001 | 0000000000000011 | 0 | 0 | 0 | 0 | 0 | 0 | 0000000000000001 | 0 | 0 |  
 | 0000000000010001 | 0000000000000011 | 0 | 1 | 0 | 1 | 0 | 1 | 0000000000010011 | 0 | 0 |  
+CHIP ALU {
+    IN  
+        x[16], y[16],zx,nx,zy,ny,f,no; 
 
+    OUT 
+        out[16], zr, ng;
+
+    PARTS:
     Mux16(a=x,  b=false,  sel=zx, out=x1);   zx為1 x設為0   
     Not16(in=x1,out=notx1);  
     Mux16(a=x1, b=notx1, sel=nx, out=x2);  nx為1 x加負號  
@@ -109,6 +116,9 @@
     Or8Way(in=outHigh, out=orHigh);   
     Or(a=orLow, b=orHigh, out=notzr);    
     Not(in=notzr, out=zr);  
-    全0的判別  
+    全0的判別 
+
+}
+ 
 
 <img src=ALU.jpg> 
