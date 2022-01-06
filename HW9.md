@@ -1,9 +1,9 @@
 1.Memory.hdl  
-CHIP Memory {
-    IN in[16], load, address[15];
-    OUT out[16];
-////RAM16本身是一個小型記憶體  
-    PARTS:
+CHIP Memory {  
+    IN in[16], load, address[15];  
+    OUT out[16];  
+////RAM16本身是一個小型記憶體   
+    PARTS:  
 		Not(in=address[14], out=N14);
 		And(a=N14, b=load, out=Mload);  ///屬於RAM16K的load
 		And(a=address[14], b=load, out=Sload);
@@ -14,6 +14,6 @@ CHIP Memory {
 		
 		Mux16(a=outM, b=outSK, sel=address[14], out=out);
 		Mux16(a=outS, b=outK, sel=address[13], out=outSK);
-}
+}  
 	  
 2.Computer.hdl   
