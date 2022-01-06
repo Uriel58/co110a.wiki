@@ -35,5 +35,5 @@ CPU.hdl
 
     
     And(a=isC, b=d3, out=writeM);   
-    /////  
+    /////writeM的輸出
 <img src=CPU.jpg>
