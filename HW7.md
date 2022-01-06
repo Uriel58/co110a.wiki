@@ -54,5 +54,6 @@
 32	@0  
 33	0;JMP  
 /////按英文輸入任意鍵可填滿，鍵盤和螢幕的互動    
+////memory screen map 區間16384-24575 KEYBOARD為24576  
 <img src=Fill.png>  
 <img src=Fill1.png>  
