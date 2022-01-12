@@ -36,7 +36,14 @@
 | 0101101110100000 | 0001111011010010 | 0 | 0 | 0 | 1 | 1 | 1 | 1100001100110010 |  
 | 0101101110100000 | 0001111011010010 | 0 | 0 | 0 | 0 | 0 | 0 | 0001101010000000 |  
 | 0101101110100000 | 0001111011010010 | 0 | 1 | 0 | 1 | 0 | 1 | 0101111111110010 |  
-    
+CHIP ALU-nostat {  
+    IN    
+        x[16], y[16],zx,nx,zy,ny,f,no;  
+
+    OUT   
+        out[16];  
+
+    PARTS:  
     Mux16(a=x,  b=false,  sel=zx, out=x1);     
     Not16(in=x1,out=notx1);  
     Mux16(a=x1, b=notx1, sel=nx, out=x2);    
@@ -52,6 +59,8 @@
     Not16(in=o1, out=noto1);     
     Mux16(a=o1, b=noto1, sel=no, out=out);  
     ///加負號的ALU
+}   
+
 <img src=ALU-nostat.jpg>  
 
 2.ALU  
@@ -92,7 +101,14 @@
 | 0000000000010001 | 0000000000000011 | 0 | 0 | 0 | 1 | 1 | 1 | 1111111111110010 | 0 | 1 |  
 | 0000000000010001 | 0000000000000011 | 0 | 0 | 0 | 0 | 0 | 0 | 0000000000000001 | 0 | 0 |  
 | 0000000000010001 | 0000000000000011 | 0 | 1 | 0 | 1 | 0 | 1 | 0000000000010011 | 0 | 0 |  
+CHIP ALU {  
+    IN   
+        x[16], y[16],zx,nx,zy,ny,f,no;  
 
+    OUT  
+        out[16], zr, ng;
+
+    PARTS:
     Mux16(a=x,  b=false,  sel=zx, out=x1);   zx為1 x設為0   
     Not16(in=x1,out=notx1);  
     Mux16(a=x1, b=notx1, sel=nx, out=x2);  nx為1 x加負號  
@@ -109,6 +125,9 @@
     Or8Way(in=outHigh, out=orHigh);   
     Or(a=orLow, b=orHigh, out=notzr);    
     Not(in=notzr, out=zr);  
-    全0的判別  
+    全0的判別 
+
+}
+ 
 
 <img src=ALU.jpg> 

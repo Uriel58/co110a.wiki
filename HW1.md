@@ -1,28 +1,64 @@
 1.NOT  
-Nand(a=in, b=in, out=out);   
+CHIP Not {  
+    IN in;  
+    OUT out;  
+
+    PARTS:  
+    Nand(a=in, b=in, out=out);  
+}    
 <img src=1.jpg>  
 2.AND  
-Nand(a=a, b=b, out=AnandB);  
-Nand(a=AnandB, b=AnandB, out=out);  
-<img src=2.jpg> 
+CHIP And {  
+    IN a, b;  
+    OUT out;  
+
+    PARTS:  
+    Nand(a=a, b=b, out=AnandB);  
+    Nand(a=AnandB, b=AnandB, out=out);  
+}     
+<img src=2.jpg>  
 3.OR  
-Not(in=a, out=nota);  
-Not(in=b, out=notb);   
-Nand(a=nota, b=notb, out=out);  
-<img src=3.jpg> 
+CHIP Or {  
+    IN a, b;  
+    OUT out;  
+
+    PARTS:  
+    Not(in=a, out=nota);  
+    Not(in=b, out=notb);  
+    Nand(a=nota, b=notb, out=out);    
+} 
+<img src=3.jpg>  
 4.XOR  
-Nand(a=a, b=b, out= AnandB);  
-Or(a=a, b=b, out= AorB);  
-And(a=AnandB, b=AorB, out=out);
+CHIP Xor {  
+    IN a, b;  
+    OUT out;  
+
+    PARTS:  
+    Nand (a=a, b=b, out= AnandB);  
+    Or   (a=a, b=b, out= AorB);  
+    And  (a=AnandB, b=AorB, out=out);  
+}  
 <img src=4.jpg> 
 5.MUX  
-Not(in=sel,out=Notsel);  
-And(a=a,b=Notsel,out=aNotsel);  
-And(a=sel,b=b,out=selb);  
-Or(a=aNotsel,b=selb,out=out);  
+CHIP Mux {  
+    IN a, b, sel;  
+    OUT out;  
+
+    PARTS:  
+		Not(in=sel, out=nsel);  
+		And(a=a, b=nsel, out=o1);  
+		And(a=b, b=sel, out=o2);  
+		Or(a=o1, b=o2, out=out);  
+}  
 <img src=5.jpg> 
-6.DMUX  
-Not(in=sel,out=Notsel);  
-And(a=in,b=Notsel,out=a);  
-And(a=in,b=sel,out=b);  
+6.DMUX   
+CHIP DMux {  
+    IN in, sel;  
+    OUT a, b;  
+
+    PARTS:  
+    Not(in=sel, out=nsel);  
+    And(a=nsel, b=in, out=a);  
+    And(a=sel,  b=in, out=b);  
+}   
 <img src=6.jpg> 
