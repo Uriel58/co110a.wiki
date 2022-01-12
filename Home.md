@@ -9,7 +9,7 @@ nand2tetris 作業都複製老師的程式碼，都有寫閱讀心得或加上�
 平時小作業都自己寫   
 補充教材學習報告  
 nand2tetris+速度議題參考老師的資料並整理  
-RISC-V 以下為參考資料  
+RISC-V 以下為參考資料  整理  
 https://weikaiwei.com/riscv/riscv-1/  
 https://zh.wikipedia.org/wiki/RISC-V  
 https://ithelp.ithome.com.tw/articles/10194637  
