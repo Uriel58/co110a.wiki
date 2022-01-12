@@ -6,5 +6,8 @@ Welcome to the co110a wiki!
 
 
 nand2tetris 作業都複製老師的程式碼，都有寫閱讀心得或加上程式註解、畫圖  
-平時小作業都自己寫  
-補充教材學習報告
+平時小作業都自己寫   
+補充教材學習報告  
+nand2tetris+速度議題參考老師的資料並整理  
+RISC-V 以下為參考資料  
+https://weikaiwei.com/riscv/riscv-1/  
