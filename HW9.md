@@ -17,8 +17,9 @@
                    ////把三個連接起來
     }  
 <img src=Memory.jpg>  	  
-2.Computer.hdl      
-CHIP Computer {    
+2.Computer.hdl     
+ 
+CHIP Computer {      
     IN reset;  
     
     PARTS:  
