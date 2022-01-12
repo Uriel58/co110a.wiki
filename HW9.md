@@ -17,12 +17,16 @@
                    ////把三個連接起來
     }  
 <img src=Memory.jpg>  	  
-2.Computer.hdl   
-
-
-
-
-
-
+2.Computer.hdl      
+CHIP Computer {    
+    IN reset;  
+    
+    PARTS:  
+    
+    ROM32K(address=pc, out=instruction);   
+    CPU(inM=outM, instruction=instruction, reset=reset, outM=inM, writeM=loadM, addressM=addressM, pc=pc);    
+    Memory(in=inM, load=loadM, address=addressM, out=outM);   
+}  
+//////就是把完整的PC+記憶體+CPU+完整版的Register  
 
 <img src=Computer.jpg>  	
