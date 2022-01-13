@@ -5,7 +5,7 @@ Welcome to the co110a wiki!
 [平時小作業](https://github.com/Uriel58/co110a/wiki/%E5%B9%B3%E6%99%82%E5%B0%8F%E4%BD%9C%E6%A5%AD)    
 
 
-nand2tetris 作業都複製老師的程式碼，都有加上程式註解、畫圖  
+nand2tetris 作業都複製老師的程式碼，都有自己理解後加上程式註解、畫圖  
 平時小作業都自己寫   
 補充教材學習報告  
 nand2tetris+速度議題參考老師的資料並整理  
